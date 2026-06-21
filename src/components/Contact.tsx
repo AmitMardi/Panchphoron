@@ -42,7 +42,14 @@ export default function Contact() {
                 </div>
                 <div>
                   <h4 className="font-bold text-foreground mb-1">Address</h4>
-                  <p className="text-foreground/80 leading-relaxed">{restaurantInfo.address}</p>
+                  <a 
+                    href="https://maps.app.goo.gl/iuHekrXJjyrU2Kqd6" 
+                    target="_blank" 
+                    rel="noopener noreferrer"
+                    className="text-foreground/80 leading-relaxed hover:text-primary transition-colors block"
+                  >
+                    {restaurantInfo.address}
+                  </a>
                 </div>
               </div>
 
