@@ -37,6 +37,9 @@ export default function RootLayout({
       lang="en"
       className={`${inter.variable} ${playfair.variable} h-full antialiased scroll-smooth`}
     >
+      <head>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+      </head>
       <body className="min-h-full flex flex-col font-sans text-foreground bg-background">
         <Navbar />
         <main className="flex-grow">{children}</main>

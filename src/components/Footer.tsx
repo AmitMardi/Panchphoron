@@ -24,14 +24,14 @@ export default function Footer() {
               {restaurantInfo.tagline}. We bring the authentic flavors of home-style Bengali cooking to your table.
             </p>
             <div className="flex gap-4">
-              <a href="#" className="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center font-bold hover:bg-primary transition-colors">
-                Fb
+              <a href="#" className="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center text-xl hover:bg-primary transition-colors">
+                <i className="fa-brands fa-square-facebook"></i>
               </a>
-              <a href="#" className="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center font-bold hover:bg-primary transition-colors">
-                Ig
+              <a href="#" className="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center text-xl hover:bg-primary transition-colors">
+                <i className="fa-brands fa-square-instagram"></i>
               </a>
-              <a href="#" className="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center font-bold hover:bg-primary transition-colors">
-                X
+              <a href="#" className="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center text-xl hover:bg-primary transition-colors">
+                <i className="fa-brands fa-square-x-twitter"></i>
               </a>
             </div>
           </div>
